@@ -2,13 +2,13 @@
   "profile": {
     "authorId": "KqkN9IgAAAAJ",
     "scholarUrl": "https://scholar.google.com/citations?user=KqkN9IgAAAAJ&hl=en",
-    "lastSynced": "2026-07-01T06:58:05Z",
+    "lastSynced": "2026-10-01T09:25:24Z",
     "source": "Google Scholar via SerpApi; verified local bibliography is preserved and duplicate title variants are merged."
   },
   "metrics": {
-    "citations": 950,
+    "citations": 982,
     "hIndex": 15,
-    "i10Index": 15
+    "i10Index": 16
   },
   "publications": [
     {
@@ -17,7 +17,7 @@
       "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)",
       "year": 2026,
       "type": "conference",
-      "citations": 1,
+      "citations": 4,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:KlAtU1dfN6UC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17725807756492777138",
       "citationId": "KqkN9IgAAAAJ:KlAtU1dfN6UC",
@@ -40,7 +40,7 @@
       "venue": "IEEE Transactions on Image Processing",
       "year": 2025,
       "type": "journal",
-      "citations": 28,
+      "citations": 31,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:3fE2CSJIrl8C",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5747424987240286825",
       "citationId": "KqkN9IgAAAAJ:3fE2CSJIrl8C",
@@ -58,6 +58,17 @@
       "citationId": "KqkN9IgAAAAJ:ULOm3_A8WrAC"
     },
     {
+      "title": "Vessel Type Classification utilizing Underwater Acoustic Data and Deep Learning",
+      "authors": "Nathala Sai Sree, Rakesh Reddy Yakkati, Aveen Dayal, M. Sabarimalai Manikandan, Jing Zhou, Linga Reddy Cenkeramaddi",
+      "venue": "19th IEEE Conference on Industrial Electronics and Applications (ICIEA)",
+      "year": 2024,
+      "type": "conference",
+      "citations": 10,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:5nxA0vEk-isC",
+      "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7961111958034721910",
+      "citationId": "KqkN9IgAAAAJ:5nxA0vEk-isC"
+    },
+    {
       "title": "Classification of Anomalies in Industrial Machines utilizing Machine Sounds and Deep Learning",
       "authors": "Nandam Sreevidya, Nathala Sai Sree, Aveen Dayal, M. Sabarimalai Manikandan, Jing Zhou, Linga Reddy Cenkeramaddi",
       "venue": "19th IEEE Conference on Industrial Electronics and Applications (ICIEA)",
@@ -67,17 +78,6 @@
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:8k81kl-MbHgC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15213709201350647071",
       "citationId": "KqkN9IgAAAAJ:8k81kl-MbHgC"
-    },
-    {
-      "title": "Vessel Type Classification utilizing Underwater Acoustic Data and Deep Learning",
-      "authors": "Nathala Sai Sree, Rakesh Reddy Yakkati, Aveen Dayal, M. Sabarimalai Manikandan, Jing Zhou, Linga Reddy Cenkeramaddi",
-      "venue": "19th IEEE Conference on Industrial Electronics and Applications (ICIEA)",
-      "year": 2024,
-      "type": "conference",
-      "citations": 6,
-      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:5nxA0vEk-isC",
-      "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7961111958034721910",
-      "citationId": "KqkN9IgAAAAJ:5nxA0vEk-isC"
     },
     {
       "title": "Improving Unsupervised Domain Adaptation: A Pseudo-Candidate Set Approach",
@@ -96,7 +96,7 @@
       "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
       "year": 2023,
       "type": "conference",
-      "citations": 81,
+      "citations": 88,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:LkGwnXOMwfcC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5764374234433092123",
       "citationId": "KqkN9IgAAAAJ:LkGwnXOMwfcC",
@@ -108,7 +108,7 @@
       "venue": "IEEE Sensors Journal",
       "year": 2023,
       "type": "journal",
-      "citations": 68,
+      "citations": 72,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:WF5omc3nYNoC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14060600905683844236",
       "citationId": "KqkN9IgAAAAJ:WF5omc3nYNoC",
@@ -167,23 +167,11 @@
       "venue": "IEEE Transactions on Neural Networks and Learning Systems",
       "year": 2021,
       "type": "journal",
-      "citations": 213,
+      "citations": 214,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:d1gkVwhDpl0C",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15093424331653449416",
       "citationId": "KqkN9IgAAAAJ:d1gkVwhDpl0C",
       "doi": "10.1109/TNNLS.2021.3054746"
-    },
-    {
-      "title": "Mini-COVIDNet: Efficient Light Weight Deep Neural Network for Ultrasound based Point-of-Care Testing of COVID-19",
-      "authors": "N. Awasthi, Aveen Dayal, Linga Reddy Cenkeramaddi, P. K. Yalavarthy",
-      "venue": "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control",
-      "year": 2021,
-      "type": "journal",
-      "citations": 92,
-      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:IjCSPb-OGe4C",
-      "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3759790672063139026",
-      "citationId": "KqkN9IgAAAAJ:IjCSPb-OGe4C",
-      "doi": "10.1109/TUFFC.2021.3068190"
     },
     {
       "title": "Deep Learning based Sign Language Digits Recognition from Thermal Images with Edge Computing System",
@@ -191,11 +179,23 @@
       "venue": "IEEE Sensors Journal",
       "year": 2021,
       "type": "journal",
-      "citations": 89,
+      "citations": 93,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:UeHWp8X0CEIC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12563481223068224736",
       "citationId": "KqkN9IgAAAAJ:UeHWp8X0CEIC",
       "doi": "10.1109/JSEN.2021.3061608"
+    },
+    {
+      "title": "Mini-COVIDNet: Efficient Light Weight Deep Neural Network for Ultrasound based Point-of-Care Testing of COVID-19",
+      "authors": "N. Awasthi, Aveen Dayal, Linga Reddy Cenkeramaddi, P. K. Yalavarthy",
+      "venue": "IEEE Transactions on Ultrasonics, Ferroelectrics, and Frequency Control",
+      "year": 2021,
+      "type": "journal",
+      "citations": 93,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:IjCSPb-OGe4C",
+      "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3759790672063139026",
+      "citationId": "KqkN9IgAAAAJ:IjCSPb-OGe4C",
+      "doi": "10.1109/TUFFC.2021.3068190"
     },
     {
       "title": "Robust Hand Gestures Recognition Using a Deep CNN and Thermal Images",
@@ -203,7 +203,7 @@
       "venue": "IEEE Sensors Journal",
       "year": 2021,
       "type": "journal",
-      "citations": 69,
+      "citations": 75,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:Y0pCki6q_DkC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=13893063322522771904",
       "citationId": "KqkN9IgAAAAJ:Y0pCki6q_DkC",
@@ -227,7 +227,7 @@
       "venue": "IEEE Sensors Journal",
       "year": 2021,
       "type": "journal",
-      "citations": 39,
+      "citations": 41,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:9yKSN-GCB0IC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=14691322401526106453",
       "citationId": "KqkN9IgAAAAJ:9yKSN-GCB0IC",
@@ -251,11 +251,33 @@
       "venue": "13th IEEE International Conference on COMmunication Systems & NETworkS (COMSNETS)",
       "year": 2021,
       "type": "conference",
-      "citations": 34,
+      "citations": 35,
       "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:2osOgNQ5qMEC",
       "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4761912033463254618",
       "citationId": "KqkN9IgAAAAJ:2osOgNQ5qMEC",
       "doi": "10.1109/COMSNETS51098.2021.9352894"
+    },
+    {
+      "title": "Effect of pre-sowing invigoration seed treatments on germination behaviour and seedling 8 (3): 166-176 vigour in wheat (Triticum aestivum L.) seeds",
+      "authors": "I Singh, PK Rai, A Dayal, DK Srivastav, N Kumari, V Dugesar",
+      "venue": "Journal of Pharmacognosy and Phytochemistry 6 (4), 932-935, 2017",
+      "year": 2017,
+      "type": "journal",
+      "citations": 8,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:_kc_bZDykSQC",
+      "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=10352715155643914045",
+      "citationId": "KqkN9IgAAAAJ:_kc_bZDykSQC"
+    },
+    {
+      "title": "Policy changes in status of forest ownership from 1865 to 2006–journey from government owned to private ownership–an analysis",
+      "authors": "RK Upadhyay, AK Bansal, PR Choudhury, MG Gogate, MN Datar, ...",
+      "venue": "Indian Forester 137 (8), 21-26, 2011",
+      "year": 2011,
+      "type": "publication",
+      "citations": 2,
+      "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=KqkN9IgAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=KqkN9IgAAAAJ:4TOpqqG69KYC",
+      "citedBy": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16400404674409500989",
+      "citationId": "KqkN9IgAAAAJ:4TOpqqG69KYC"
     }
   ]
 }
